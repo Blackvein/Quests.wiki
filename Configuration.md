@@ -192,66 +192,42 @@ quests:
 |--------------|-------------|-------------|
 | break-block-ids | number | IDs of blocks that need to be broken |
 | break-block-amounts | number | Amounts of blocks that need to be broken |
-
 | damage-block-ids | number | IDs of blocks that need to be damaged (hit) |
 | damage-block-amounts | number | Amounts of blocks that need to be damaged |
-
 | place-block-ids | number | IDs of blocks that need to be placed |
 | place-block-amounts | number | Amounts of blocks that need to be placed |
-
 | use-block-ids | number | IDs of blocks that need to be used (Such as levers, doors, buttons etc.) |
 | use-block-amounts | number | Amounts of blocks that need to be used |
-
 | cut-block-ids | number | IDs of blocks that need to be cut (Right click w/ shears) |
 | cut-block-amounts | number | Amounts of blocks that need to be cut |
-
 | fish-to-catch | number | Number of fish that need to be caught |
-
 | players-to-kill | number | Number of players that need to be killed |
-
 | enchantments | string | Names of enchantments (for names, see below) that need to be enchanted to items |
 | enchantment-item-ids | number | Item IDs that the enchantments need to be applied to |
 | enchantment-amounts | number | Number of times the enchantments need to be enchanted on the items |
-
-____ (Citizens 2 required) ____
-
-| items-to-deliver | itemstack | Items that need to be delivered to an NPC (For how to format entries in this list, read here) |
-| npc-delivery-ids | number | IDs of NPCs that the items must be delivered to |
-| delivery-messages | string | List of random messages to print to the player when they deliver some (but not all) of the required items to the NPC. |
-
-| npc-ids-to-talk-to | list | IDs of NPCs that need to be interacted with (right-clicked) |
-
-| npc-ids-to-kill | list | IDs of NPCs that need to be killed |
-| npc-kill-amounts | number | Number of times the NPCs need to be killed |
-
+| items-to-deliver | itemstack | Requires Citizens 2. Items that need to be delivered to an NPC (For how to format entries in this list, read here) |
+| npc-delivery-ids | number | Requires Citizens 2. IDs of NPCs that the items must be delivered to |
+| delivery-messages | string | Requires Citizens 2. List of random messages to print to the player when they deliver some (but not all) of the required items to the NPC. |
+| npc-ids-to-talk-to | list | Requires Citizens 2. IDs of NPCs that need to be interacted with (right-clicked) |
+| npc-ids-to-kill | list | Requires Citizens 2. IDs of NPCs that need to be killed |
+| npc-kill-amounts | number | Requires Citizens 2. Number of times the NPCs need to be killed |
 | mobs-to-kill | list | Names of mobs (for names, see below) that need to be killed |
 | mob-amounts | number | Amounts of mobs that need to be killed |
 | (Optional)locations-to-kill | list | World and Coordinates that the mobs need to be killed at, following this format: WorldName x y z |
 | (Required if locations are put) kill-location-radii | number | Radii that the mobs can be killed around. e.g. 10 would be 10 blocks around the location. |
-| (Required if locations are put) kill-location-names | list | Names of the locations (e.g. Cave) |
-NOTE: do not try to put location-mob-killing with regular mob-killing in the same Stage
+| (Required if locations are put) kill-location-names | list | Names of the locations (e.g. Cave) NOTE: do not try to put location-mob-killing with regular mob-killing in the same Stage |
 
 | locations-to-reach | list | Locations that need to be reached, following this format: WorldName x y z |
 | reach-location-radii | number | Radii around the locations that create a 'zone' the player can walk in and be considered 'at the location'. e.g. 10 would be 10 blocks around the location |
 | reach-location-names | list | Names of locations (e.g. Cave) |
-
 | mobs-to-tame | list | Names of mobs (for names, see below) that need to be tamed |
 | mob-tame-amounts | number | Amounts of mobs that need to be tamed |
-
 | sheep-to-shear | list | Colors of sheep (for color names, see below) that need to be sheared |
 | sheep-amounts | number | Amounts of sheep that need to be sheared |
-
-
 | password-displays | list | List of questions to ask the player that they must answer |
 | password-phrases | list | List of answers that the player must type in chat |
-
-
 | script-to-run | string | Name of Denizen script to be executed after the Stage is completed |
-
-
 | objective-override | string | This will be shown to the player as their current objective, rather than what the objectives would normally show. |
-
-
 | start-event | string | Name of Event (See Tutorial for creating Events)to fire when the Stage has begun. |
 | finish-event | string | Name of Event to fire when the Stage is completed. |
 | disconnect-event | string | Name of Event to fire when the player disconnects while on the Stage. |
@@ -271,7 +247,6 @@ This example will fire RodEvent when the player types "i want a fishing rod" (ca
 
 | delay | number | Amount of time (in seconds) that the player must wait after completing this Stage, before the Quest will advance to the next one |
 | (Optional) delay-message | string | Message sent to the player when the delay begins |
-
 | start-message | string | Message displayed at start of a stage. |
 | finish-message | string | Message displayed at the completion of a stage. |
 
@@ -280,35 +255,16 @@ This example will fire RodEvent when the player types "i want a fishing rod" (ca
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
 | items | | Item rewards (For how to format entries in this list, read here) |
-
-____ (RPGItems required) ____
-
-| rpg-item-ids | | IDs of RPG Items to give to the player |
-
-| rpg-item-amounts | | Amount of each RPG Item to give to the player |
-____ ____ ____ ____ ____ ____
-
-____ (PhatLoots required) ____
-
-| phat-loots | list | Names of PhatLoots to give to the player |
-____ ____ ____ ____ ____ ____
-
-| money | number | Economy currency given as a reward |
-
-| exp | number | Experience given as a reward |
-
-| quest-points | number | Quest Points given as a reward |
-
-| commands | list | List of commands to be executed by the server (You may put "<player>" to refer to the player who completed the Quest. Leave slashes out.) |
-
-| permissions | list | List of permissions to be given to the player (NOTE: You must have some sort of Permissions plugin installed, SuperPerms will NOT work)  |
-
-
-mcMMO
-
-| mcmmo-skills | list | List of mcMMO skills to level up |
-
-| mcmmo-levels | number | Amount of levels to level up |
+| rpg-item-ids | | Requires RPGItems. IDs of RPG Items to give to the player |
+| rpg-item-amounts | | Requires RPGItems. Amount of each RPG Item to give to the player |
+| phat-loots | list | Requires PhatLoots. Names of PhatLoots to give to the player |
+| money | number | Requires PhatLoots. Economy currency given as a reward |
+| exp | number | Requires PhatLoots. Experience given as a reward |
+| quest-points | number | Requires PhatLoots. Quest Points given as a reward |
+| commands | list | Requires PhatLoots. List of commands to be executed by the server (You may put "<player>" to refer to the player who completed the Quest. Leave slashes out.) |
+| permissions | list | Requires PhatLoots. List of permissions to be given to the player (NOTE: You must have some sort of Permissions plugin installed, SuperPerms will NOT work)  |
+| mcmmo-skills | list | Requires mcMMO. List of mcMMO skills to level up |
+| mcmmo-levels | number | Requires mcMMO. Amount of levels to level up |
 
 Skill names
 
