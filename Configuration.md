@@ -182,8 +182,143 @@ quests:
 | quest-points| number | Amount of Quest Points required to start the quest. |
 | quests | list | Quests that must have been already completed to take the quest. |
 | quest-blocks | list |  Quests that, once completed, disable the player's ability to take the quest. |
-| heroes-primary-class | Requires [Heroes](http://www.spigotmc.org/resources/heroes-rpg.305/)Heroes. Primary Heroes class needed to accept the quest. |
-| heroes-secondary-class | Requires [Heroes](http://www.spigotmc.org/resources/heroes-rpg.305/)Heroes. Secondary Heroes class needed to accept the quest.
+| heroes-primary-class | Requires [Heroes](http://www.spigotmc.org/resources/heroes-rpg.305/). Primary Heroes class needed to accept the quest. |
+| heroes-secondary-class | Requires [Heroes](http://www.spigotmc.org/resources/heroes-rpg.305/). Secondary Heroes class needed to accept the quest.
+| fail-requirement-message | Message to send to the player if the requirements are not met. This is necessary if a quest has any requirements.
 
 ##### Stages
+
+break-block-ids: IDs of blocks that need to be broken
+break-block-amounts: Amounts of blocks that need to be broken
+
+damage-block-ids: IDs of blocks that need to be damaged (hit)
+damage-block-amounts: Amounts of blocks that need to be damaged 
+
+place-block-ids: IDs of blocks that need to be placed
+place-block-amounts: Amounts of blocks that need to be placed
+
+use-block-ids: IDs of blocks that need to be used (Such as levers, doors, buttons etc.)
+use-block-amounts: Amounts of blocks that need to be used
+
+cut-block-ids: IDs of blocks that need to be cut (Right click w/ shears)
+cut-block-amounts: Amounts of blocks that need to be cut
+
+fish-to-catch: Number of fish that need to be caught
+
+players-to-kill: Number of players that need to be killed
+
+enchantments: Names of enchantments (for names, see below) that need to be enchanted to items
+enchantment-item-ids: Item IDs that the enchantments need to be applied to
+enchantment-amounts: Number of times the enchantments need to be enchanted on the items
+
+____ (Citizens 2 required) ____
+
+items-to-deliver: Items that need to be delivered to an NPC (For how to format entries in this list, read here)
+npc-delivery-ids: IDs of NPCs that the items must be delivered to
+delivery-messages: List of random messages to print to the player when they deliver some (but not all) of the required items to the NPC. 
+
+npc-ids-to-talk-to: IDs of NPCs that need to be interacted with (right-clicked)
+
+npc-ids-to-kill: IDs of NPCs that need to be killed
+npc-kill-amounts: Number of times the NPCs need to be killed
+
+
+mobs-to-kill: Names of mobs (for names, see below) that need to be killed
+mob-amounts: Amounts of mobs that need to be killed
+(Optional)locations-to-kill : World and Coordinates that the mobs need to be killed at, following this format: WorldName x y z
+(Required if locations are put) kill-location-radii: Radii that the mobs can be killed around. e.g. 10 would be 10 blocks around the location.
+(Required if locations are put) kill-location-names: Names of the locations (e.g. Cave)
+NOTE: do not try to put location-mob-killing with regular mob-killing in the same Stage 
+
+locations-to-reach: Locations that need to be reached, following this format: WorldName x y z
+reach-location-radii: Radii around the locations that create a 'zone' the player can walk in and be considered 'at the location'. e.g. 10 would be 10 blocks around the location
+reach-location-names: Names of locations (e.g. Cave)
+
+mobs-to-tame: Names of mobs (for names, see below) that need to be tamed
+mob-tame-amounts: Amounts of mobs that need to be tamed
+
+sheep-to-shear: Colors of sheep (for color names, see below) that need to be sheared
+sheep-amounts: Amounts of sheep that need to be sheared
+
+
+password-displays: List of questions to ask the player that they must answer
+password-phrases: List of answers that the player must type in chat
+
+
+script-to-run: Name of Denizen script to be executed after the Stage is completed
+
+
+objective-override: This will be shown to the player as their current objective, rather than what the objectives would normally show.
+
+
+start-event: Name of Event (See Tutorial for creating Events)to fire when the Stage has begun.
+finish-event: Name of Event to fire when the Stage is completed.
+disconnect-event: Name of Event to fire when the player disconnects while on the Stage.
+death-event: Name of Event to fire when the player dies while on the Stage.
+chat-events: List of Events to fire when the player types respective chat triggers
+chat-event-triggers: List of chat messages that fire respective events when the player types them in.
+
+Example
+
+chat-events:
+  - RodEvent
+  - GoodJob
+chat-event-triggers:
+  - i want a fishing rod
+  - job
+This example will fire RodEvent when the player types "i want a fishing rod" (case insensitive), and GoodJob when the player types "job". 
+
+delay:: Amount of time (in milliseconds) that the player must wait after completing this Stage, before the Quest will advance to the next one
+(Optional) delay-message: Message sent to the player when the delay begins 
+
+start-message: Message displayed at start of a stage.
+finish-message: Message displayed at the completion of a stage.
+
 ##### Rewards
+
+items: Item rewards (For how to format entries in this list, read here)
+
+____ (RPGItems required) ____
+
+rpg-item-ids: IDs of RPG Items to give to the player
+
+rpg-item-amounts: Amount of each RPG Item to give to the player
+____ ____ ____ ____ ____ ____
+
+____ (PhatLoots required) ____
+
+phat-loots: Names of PhatLoots to give to the player
+____ ____ ____ ____ ____ ____
+
+money: Economy currency given as a reward
+
+exp: Experience given as a reward
+
+quest-points: Quest Points given as a reward
+
+commands: List of commands to be executed by the server (You may put "<player>" to refer to the player who completed the Quest. Leave slashes out.)
+
+permissions: List of permissions to be given to the player (NOTE: You must have some sort of Permissions plugin installed, SuperPerms will NOT work) 
+
+
+mcMMO
+
+mcmmo-skills: List of mcMMO skills to level up
+
+mcmmo-levels: Amount of levels to level up
+
+Skill names
+
+Acrobatics
+All (Will give all mcMMO skills levels)
+Archery
+Axes
+Excavation
+Fishing
+Herbalism
+Mining
+Repair
+Swords
+Taming
+Unarmed
+Woodcutting
