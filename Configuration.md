@@ -190,16 +190,16 @@ quests:
 
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
-| break-block-ids | number | IDs of blocks that need to be broken |
-| break-block-amounts | number | Amounts of blocks that need to be broken |
-| damage-block-ids | number | IDs of blocks that need to be damaged (hit) |
-| damage-block-amounts | number | Amounts of blocks that need to be damaged |
-| place-block-ids | number | IDs of blocks that need to be placed |
-| place-block-amounts | number | Amounts of blocks that need to be placed |
-| use-block-ids | number | IDs of blocks that need to be used (Such as levers, doors, buttons etc.) |
-| use-block-amounts | number | Amounts of blocks that need to be used |
-| cut-block-ids | number | IDs of blocks that need to be cut (Right click w/ shears) |
-| cut-block-amounts | number | Amounts of blocks that need to be cut |
+| break-block-names | list | Material names of blocks that need to be broken |
+| break-block-amounts | list | Amounts of blocks that need to be broken |
+| damage-block-names | list | Material named of blocks that need to be damaged (hit) |
+| damage-block-amounts | list | Amounts of blocks that need to be damaged |
+| place-block-names| list | Material names of blocks that need to be placed |
+| place-block-amounts | list | Amounts of blocks that need to be placed |
+| use-block-names| list | Material names of blocks that need to be used (Such as levers, doors, buttons etc.) |
+| use-block-amounts | list | Amounts of blocks that need to be used |
+| cut-block-names| list | Material names of blocks that need to be cut (Right click w/ shears) |
+| cut-block-amounts | list | Amounts of blocks that need to be cut |
 | fish-to-catch | number | Number of fish that need to be caught |
 | players-to-kill | number | Number of players that need to be killed |
 | enchantments | string | Names of enchantments (for names, see below) that need to be enchanted to items |
