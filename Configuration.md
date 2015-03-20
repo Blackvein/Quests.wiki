@@ -34,15 +34,15 @@ quester-blacklist:
 | allow-command-quests-with-npcs | true/false | Whether players can accept/manage NPC quests via command. |
 | show-requirements | true/false | Allow players to see requirements for quests. |
 | allow-quitting | true/false | If players are permitted to quit quests after taking them. |
-| ignore-locked-quests | true/false | TODO |
+| ignore-locked-quests | true/false | Ignore locked quests when checking if a player has a quest. |
 | debug-mode | true/false | Whether to print debug information if an error occurs while loading. |
 | generate-files-on-join | true/false | Generate a player data files when that player first joins the server or only when they he/she first uses Quests. |
 | kill-delay | number | How long (in seconds) a player should have to wait after they kill a player for a quest before they can kill that player again. |
 | accept-timeout | number | How long (in seconds) a player should be able to accept/deny a quest before the prompt cancels automatically. |
 | show-npc-effects | true/false | Play a particle effect near NPCs that have an available quest for a player within 32 blocks? |
 | npc-effect | string | The particle effect to be played (ex. note, enchant, crit, spell, portal). |
-| max-quests | number | TODO |
-| convert-data-on-startup | true/false | TODO |
+| max-quests | number | Maximum number of quests a given player can have at any time. |
+| convert-data-on-startup | true/false | Replace username references in player data files with UUIDs from Mojang's account database. |
 | quester-blacklist| list | An unlimited list of unique user IDs (UUIDs) for players that are to be completely ignored by Quests. |
 
 ### data.yml
