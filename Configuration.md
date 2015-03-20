@@ -242,9 +242,9 @@ quests:
 
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
-| items | | Item rewards (For how to format entries in this list, read here) |
-| rpg-item-ids | | Requires RPGItems. IDs of RPG Items to give to the player |
-| rpg-item-amounts | | Requires RPGItems. Amount of each RPG Item to give to the player |
+| items | list | Item rewards (For how to format entries in this list, read here) |
+| rpg-item-ids | list | Requires RPGItems. IDs of RPG Items to give to the player |
+| rpg-item-amounts | list | Requires RPGItems. Amount of each RPG Item to give to the player |
 | phat-loots | list | Requires PhatLoots. Names of PhatLoots to give to the player |
 | money | number | Requires PhatLoots. Economy currency given as a reward |
 | exp | number | Requires PhatLoots. Experience given as a reward |
