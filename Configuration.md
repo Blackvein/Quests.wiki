@@ -203,10 +203,10 @@ quests:
 | fish-to-catch | number | Number of fish that need to be caught |
 | players-to-kill | number | Number of players that need to be killed |
 | enchantments | string | Names of enchantments (for names, see below) that need to be enchanted to items |
-| enchantment-item-ids | number | Item IDs that the enchantments need to be applied to |
-| enchantment-amounts | number | Number of times the enchantments need to be enchanted on the items |
+| enchantment-item-names| list | Material names that the enchantments need to be applied to |
+| enchantment-amounts | list | Number of times the enchantments need to be enchanted on the items |
 | items-to-deliver | itemstack | Requires Citizens 2. Items that need to be delivered to an NPC (For how to format entries in this list, read here) |
-| npc-delivery-ids | number | Requires Citizens 2. IDs of NPCs that the items must be delivered to |
+| npc-delivery-ids | list | Requires Citizens 2. IDs of NPCs that the items must be delivered to |
 | delivery-messages | string | Requires Citizens 2. List of random messages to print to the player when they deliver some (but not all) of the required items to the NPC. |
 | npc-ids-to-talk-to | list | Requires Citizens 2. IDs of NPCs that need to be interacted with (right-clicked) |
 | npc-ids-to-kill | list | Requires Citizens 2. IDs of NPCs that need to be killed |
@@ -233,17 +233,6 @@ quests:
 | death-event | string | Name of Event to fire when the player dies while on the Stage. |
 | chat-events | list | List of Events to fire when the player types respective chat triggers |
 | chat-event-triggers | list | List of chat messages that fire respective events when the player types them in. |
-
-Example
-
-chat-events:
-  - RodEvent
-  - GoodJob
-chat-event-triggers:
-  - i want a fishing rod
-  - job
-This example will fire RodEvent when the player types "i want a fishing rod" (case insensitive), and GoodJob when the player types "job".
-
 | delay | number | Amount of time (in seconds) that the player must wait after completing this Stage, before the Quest will advance to the next one |
 | (Optional) delay-message | string | Message sent to the player when the delay begins |
 | start-message | string | Message displayed at start of a stage. |
