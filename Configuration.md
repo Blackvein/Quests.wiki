@@ -216,7 +216,6 @@ quests:
 | (Optional)locations-to-kill | list | World and Coordinates that the mobs need to be killed at, following this format: WorldName x y z |
 | (Required if locations are put) kill-location-radii | number | Radii that the mobs can be killed around. e.g. 10 would be 10 blocks around the location. |
 | (Required if locations are put) kill-location-names | list | Names of the locations (e.g. Cave) NOTE: do not try to put location-mob-killing with regular mob-killing in the same Stage |
-
 | locations-to-reach | list | Locations that need to be reached, following this format: WorldName x y z |
 | reach-location-radii | number | Radii around the locations that create a 'zone' the player can walk in and be considered 'at the location'. e.g. 10 would be 10 blocks around the location |
 | reach-location-names | list | Names of locations (e.g. Cave) |
