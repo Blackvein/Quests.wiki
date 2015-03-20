@@ -162,7 +162,7 @@ quests:
 | name | string | A name for the quest. This is what the player will see. |
 | ask-message | string | Prompt sent to the player when he/she attempts to take the quest. |
 | finish-message | string | A message sent to the player upon completing the quest. |
-| npc-giver-id | The ID of the Citizens NPC that will hand out this quest. |
+| npc-giver-id | number | The ID of the Citizens NPC that will hand out this quest. |
 | redo-delay | number | Time (in seconds) that a player must wait before taking the quest again. |
 | gui-display | itemstack | Item to be displayed as the quest's GUI item. Will show the ask-message as lore if no lore is set.
 | block-start | location | A block that the player can right-click on to take the quest. Format is "worldName x y z".
