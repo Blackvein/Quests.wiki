@@ -21,10 +21,10 @@ npc-effect: portal
 max-quests: 0
 convert-data-on-startup: false
 quester-blacklist:
-- UUID
-- UUID
-- UUID
-- UUID
+  - UUID
+  - UUID
+  - UUID
+  - UUID
 ....
 
 | Key | Default Value | Description |
