@@ -168,7 +168,22 @@ quests:
 | block-start | location | A block that the player can right-click on to take the quest. Format is "worldName x y z".
 | region | string | Name of a WorldGuard region that a player must be inside in order to accept the quest (via command).
 | event | list | The initial event to run when the player starts the quest.
-| requirements | list | Items and such required to being the quest.
-| rewards | list | Money, items, quest points, and other prizes to give the player upon completing the quest.
+| requirements | list | Items and such required to being the quest. See "Requirements" below.
+| stages | ordered list | Data for each stage including items to deliver, string messages, et al. See "Stages" below.
+| rewards | list | Money, items, quest points, and other prizes to give the player upon completing the quest. See "Rewards" below.
 
-##### test
+##### Requirements
+
+| Key | Data Type | Description |
+|--------------|-------------|-------------|
+| items | itemstack | Items required to begin the quest. |
+| remove-items | true/false | Whether the required items should be removed from the quester's inventory. |
+| money | number | Amount of currency required to start the quest. |
+| quest-points| number | Amount of Quest Points required to start the quest. |
+| quests | list | Quests that must have been already completed to take the quest. |
+| quest-blocks | list |  Quests that, once completed, disable the player's ability to take the quest. |
+| heroes-primary-class | Requires [Heroes](http://www.spigotmc.org/resources/heroes-rpg.305/)Heroes. Primary Heroes class needed to accept the quest. |
+| heroes-secondary-class | Requires [Heroes](http://www.spigotmc.org/resources/heroes-rpg.305/)Heroes. Secondary Heroes class needed to accept the quest.
+
+##### Stages
+##### Rewards
