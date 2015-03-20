@@ -47,7 +47,7 @@ quester-blacklist:
 
 ### data.yml
 
-This configuration file is only used to store which NPCs are to display GUIs to players and will be empty if no GUIs have been set. Don't edit this file unless you know what you're doing.
+This configuration file is used to store which NPCs are to display GUIs to players and will be empty if no GUIs have been set. Don't edit this file unless you know what you're doing.
 
 ### events.yml
 ````
