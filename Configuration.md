@@ -29,7 +29,7 @@ quester-blacklist:
 
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
-| language | string | Which language file ending in ".yml" will be used. For example, a value of "fr" will cause "fr.yml" to be loaded. |
+| language | string | Which language file ending in ".yml" will be used. For example, a value of "fr" will result in "fr.yml" being loaded. |
 | allow-command-questing | true/false | Whether or not players are allowed to accept and manage quests via command (e.g. /quests take SomeQuest). |
 | allow-command-quests-with-npcs | true/false | Whether players can accept/manage NPC quests via command. |
 | show-requirements | true/false | Allow players to see requirements for quests. |
