@@ -29,21 +29,21 @@ quester-blacklist:
 
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
-| language | string | What language file should we load? (It will add .yml to the end. The default is 'en' so it will look for en.yml) |
-| allow-command-questing | true/false | Should players be allowed to take any Quest via command? (e.g. /quests take SomeQuest) |
-| allow-command-quests-with-npcs | true/false | Should players be allowed to take NPC Quests via command? |
-| show-requirements | true/false | If a player looks up information on a Quest, should the requirements be displayed? |
-| allow-quitting | true/false | Should players be allowed to quit a Quest after they've taken it? |
+| language | string | Which language file ending in ".yml" will be used. For example, a value of "fr" will cause "fr.yml" to be loaded. |
+| allow-command-questing | true/false | Whether or not players are allowed to accept and manage quests via command (e.g. /quests take SomeQuest). |
+| allow-command-quests-with-npcs | true/false | Whether players can accept/manage NPC quests via command. |
+| show-requirements | true/false | Allow players to see requirements for quests. |
+| allow-quitting | true/false | If players are permitted to quit quests after taking them. |
 | ignore-locked-quests | true/false | TODO |
-| debug-mode | true/false | Should we print out debugging information if an error occurs while loading? |
-| generate-files-on-join | true/false | Should Quests files be generated when players first join the server, or only when they first do Quest-related things? |
-| kill-delay | number | How long (in seconds) should a player have to wait after they kill a player, before they can kill that player again (for a Quest objective)? |
-| accept-timeout | number | How long (in seconds) should a player have to accept/deny a Quest before the prompt automatically cancels? |
-| show-npc-effects | true/false | Should we play a visual effect near NPC's that have an available Quest for a player? |
-| npc-effect | string | Which visual effect should we play? (ex. note, enchant, crit, spell, portal) |
+| debug-mode | true/false | Whether to print debug information if an error occurs while loading. |
+| generate-files-on-join | true/false | Generate a player data files when that player first joins the server or only when they he/she first uses Quests. |
+| kill-delay | number | How long (in seconds) a player should have to wait after they kill a player for a quest before they can kill that player again. |
+| accept-timeout | number | How long (in seconds) a player should be able to accept/deny a quest before the prompt cancels automatically. |
+| show-npc-effects | true/false | Play a particle effect near NPCs that have an available quest for a player within 32 blocks? |
+| npc-effect | string | The particle effect to be played (ex. note, enchant, crit, spell, portal). |
 | max-quests | number | TODO |
 | convert-data-on-startup | true/false | TODO |
-| quester-blacklist| list | If you are having problems with particular usernames (generally client mods and such), enter the usernames here and Quests will ignore them. |
+| quester-blacklist| list | An unlimited list of unique user IDs (UUIDs) for players that are to be completely ignored by Quests. |
 
 ### data.yml
 
