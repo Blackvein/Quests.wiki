@@ -2,7 +2,7 @@
 
 ### config.yml
 
-Below is a copy of the default config.yml.
+When Quests is first run, a config.yml file will be created in the /plugins/Quests directory. The configuration may vary depending on the version of Quests. However, an example of a default config.yml is provided below.
 
 ````
 language: en
@@ -34,34 +34,13 @@ quester-blacklist:
 | allow-command-quests-with-npcs | true/false | Should players be allowed to take NPC Quests via command? |
 | show-requirements | true/false | If a player looks up information on a Quest, should the requirements be displayed? |
 | allow-quitting | true/false | Should players be allowed to quit a Quest after they've taken it? |
-
-
+| ignore-locked-quests | true/false | TODO |
 | debug-mode | true/false | Should we print out debugging information if an error occurs while loading? |
 | generate-files-on-join | true/false | Should Quests files be generated when players first join the server, or only when they first do Quest-related things? |
 | kill-delay | number | How long (in seconds) should a player have to wait after they kill a player, before they can kill that player again (for a Quest objective)? |
 | accept-timeout | number | How long (in seconds) should a player have to accept/deny a Quest before the prompt automatically cancels? |
 | show-npc-effects | true/false | Should we play a visual effect near NPC's that have an available Quest for a player? |
-| npc-effect | string | Which visual effect should we play? (See list below) |
+| npc-effect | string | Which visual effect should we play? (ex. note, enchant, crit, spell, portal) |
 | max-quests | number | TODO |
 | convert-data-on-startup | true/false | TODO |
 | quester-blacklist| list | If you are having problems with particular usernames (generally client mods and such), enter the usernames here and Quests will ignore them. |
-
-
-NPC Effects
-
-
-Experiment each of these effects with the npc-effect configuration option!
-
-
-enchant - Enchantment Table 'glyphs' effect
-crit - Player critical hit effect
-spell - Generic spell effect
-magiccrit - Generic spell critical hit effect
-mobspell - Mob spell effect
-note - Jukebox music note effect
-portal - Nether portal effect
-dust - Dust puff effect
-witch - Witch ambient effect
-snowball - Snowball break effect
-splash - Potion splash effect
-smoke - Fire smoke effect
