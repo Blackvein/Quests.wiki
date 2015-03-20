@@ -4,7 +4,7 @@
 
 Below is a copy of the default config.yml.
 
-''''
+````
 language: en
 allow-command-questing: true
 allow-command-quests-with-npcs: false
@@ -25,7 +25,7 @@ quester-blacklist:
   - UUID
   - UUID
   - UUID
-....
+````
 
 | Key | Default Value | Description |
 |--------------|-------------|-------------|
