@@ -164,10 +164,10 @@ quests:
 | finish-message | string | A message sent to the player upon completing the quest. |
 | npc-giver-id | The ID of the Citizens NPC that will hand out this quest. |
 | redo-delay | number | Time (in seconds) that a player must wait before taking the quest again. |
-| gui-display | Item to be displayed as the quest's GUI item. Will show the ask-message as lore if no lore is set.
-| block-start | A block that the player can right-click on to take the quest. Format is "worldName x y z".
-| region | Name of a WorldGuard region that a player must be inside in order to accept the quest (via command).
-| event | The initial event to run when the player starts the quest.
-| requirements | Items and such required to being the quest.
-| rewards | Money, items, quest points, and other prizes to give the player upon completing the quest.
+| gui-display | itemstack | Item to be displayed as the quest's GUI item. Will show the ask-message as lore if no lore is set.
+| block-start | location | A block that the player can right-click on to take the quest. Format is "worldName x y z".
+| region | string | Name of a WorldGuard region that a player must be inside in order to accept the quest (via command).
+| event | list | The initial event to run when the player starts the quest.
+| requirements | list | Items and such required to being the quest.
+| rewards | list | Money, items, quest points, and other prizes to give the player upon completing the quest.
 
