@@ -1,9 +1,35 @@
-Configuration
+# Configuration
 
+### config.yml
 
+Below is a copy of the default config.yml.
 
-language:
-What language file should we load? (It will add .yml to the end. The default is 'en' so it will look for en.yml)
+....
+language: en
+allow-command-questing: true
+allow-command-quests-with-npcs: false
+show-requirements: true
+allow-quitting: true
+ignore-locked-quests: false
+debug-mode: false
+generate-files-on-join: false
+kill-delay: 600
+accept-timeout: 20
+snoop: true
+show-npc-effects: true
+npc-effect: portal
+max-quests: 0
+convert-data-on-startup: false
+quester-blacklist:
+- UUID
+- UUID
+- UUID
+- UUID
+....
+
+| Key | Default Value | Description |
+|--------------|-------------|-------------|
+| language | en | What language file should we load? (It will add .yml to the end. The default is 'en' so it will look for en.yml) |
 
 allow-command-questing: true/false
 Should players be allowed to take any Quest via command? (e.g. /quests take SomeQuest)
