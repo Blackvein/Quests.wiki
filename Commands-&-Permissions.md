@@ -1,5 +1,3 @@
-# Commands & Permissions
-
 The 4 main commands are **/quests**, **/quest**, **/questadmin**, and **/events**.
 
 Rather than categorize all sub-commands, it is simpler to just post Quests' internal plugin.yml. This is a file containing all commands and permissions, along with their descriptions and default values.
