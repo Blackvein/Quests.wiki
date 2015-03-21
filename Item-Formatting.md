@@ -2,7 +2,7 @@ When you create and save a quest, Quests remembers this in one of two ways.
 
 ### List
 
-Here is an example of Quests saving the data from a quest Stage in an ItemStack.
+Here is an example of Quests saving the data from a quest Stage in a list.
 
 ````
 break-block-names:
@@ -17,7 +17,7 @@ In this method of saving, there is no further configuration available.
 
 ### ItemStack
 
-Here is an example of Quests saving the data from a quest Reward in a list.
+Here is an example of Quests saving the data from a quest Reward in an ItemStack.
 
 ````
 items:
