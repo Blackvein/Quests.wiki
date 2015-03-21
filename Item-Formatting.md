@@ -17,7 +17,7 @@ In this method of saving, there is no further configuration available.
 
 ### ItemStack
 
-Here is an example of Quests saving the data from a quest Stage in a list.
+Here is an example of Quests saving the data from a quest Reward in a list.
 
 ````
 items:
