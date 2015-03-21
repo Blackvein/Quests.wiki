@@ -1,6 +1,6 @@
 If you are updating from Quests 2.0.0 ALPHA, you will need to adjust your configuration files manually.
 
-First, Item data in quests.yml is now handled with Material names instead of Item IDs. Please regenerate your configuration or manually update it using Material names from the link below (ex. replace "id-264" with "name-diamond"). If you have items with displaynames, you will need to update them as well (ex. "name-Fancy Dirt" becomes "displayname-Fancy Dirt").
+First, item data in quests.yml is now handled with Material names instead of Item IDs. Please regenerate your configuration or manually update it using Material names from the link below (ex. replace "id-264" with "name-diamond"). If you have items with displaynames, you will need to update them as well (ex. "name-Fancy Dirt" becomes "displayname-Fancy Dirt").
 
 https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 
