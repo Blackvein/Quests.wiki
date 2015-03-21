@@ -49,4 +49,4 @@ You may put any of the following formatting tokens into your language files.
 
 ### Parsing
 
-If you are ever unsure about whether or not your edits are correct, or you receive errors on startup, try using an online YAML parser to check your language file. Once such parser can be found [here](http://yaml-online-parser.appspot.com/).
+If you are ever unsure about whether or not your edits are correct, or you receive errors on startup, try using an online YAML parser to check your language file. One such parser can be found [here](http://yaml-online-parser.appspot.com/).
