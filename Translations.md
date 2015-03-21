@@ -2,7 +2,7 @@ Quests has a language file which is located at /plugins/Quests/lang/en.yml by de
 
 ### Updates
 
-As of Quests 2.2.2, new language strings will be added to a new file in the same folder as your langauge file. This file will be named similarly to your current file, but with "_new" appended at the end of the name (for example, "en_new.yml" or "fr_new.yml"). Simply copy the strings from this new file into your current one.
+As of Quests 2.2.2, new language strings will sometimes be added to a new file in the same folder as your language file when you update Quests. This file will be named similarly to your current file, but with "_new" appended at the end of the name (for example, "en_new.yml" or "fr_new.yml"). Simply copy the strings from this new file into your current one.
 
 If you are using the default "en.yml" language file, you may also simply delete the file and allow Quests to create a new one with the updated strings next time the server is started.
 
@@ -27,7 +27,7 @@ You may put any of the following formatting tokens into your language files.
 * %bold% - Bold chat color
 * %italic% - Italic chat color
 * %underline% - Underline chat color
-* %strikethrough% - Strikethrough chat color
+* %strikethrough% - Strike-through chat color
 * %magic% - Magic (end text) chat color
 * %reset% - Reset formatting
 * %white% - White chat color
