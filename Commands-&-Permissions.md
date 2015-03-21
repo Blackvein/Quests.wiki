@@ -1,4 +1,4 @@
-# Commands & Perms
+# Commands & Permissions
 
 The 4 main commands are **/quests**, **/quest**, **/questadmin**, and **/events**.
 
