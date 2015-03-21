@@ -225,7 +225,7 @@ quests:
 | sheep-amounts | number | Amounts of sheep that need to be sheared. |
 | password-displays | list | List of questions to ask the player that they must answer. |
 | password-phrases | list | List of answers that the player must type in chat. |
-| script-to-run | string | Requires [Denizen](http://ci.citizensnpcs.co/view/All/job/Denizen/). Name of Denizen script to be executed after the Stage is completed. |
+| script-to-run | string | Requires [Denizen](http://ci.citizensnpcs.co/view/All/job/Denizen/). Name of Denizen task script to be executed after the Stage is completed. |
 | objective-override | string | This will be shown to the player as their current objective, rather than what the objectives would normally show. |
 | start-event | string | Name of Event to fire when the Stage has begun. |
 | finish-event | string | Name of Event to fire when the Stage is completed. |
