@@ -11,7 +11,7 @@ break-block-amounts:
   - 10
 ````
 
-The name can be nearly any Material name from [this page](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html), except for a select few. For example, WOOD_DOOR will not work as it refers to the item, not the block (use WOOD_EN__DOOR for this).
+The name can be nearly any Material name from [this page](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html), except for a select few. For example, WOOD_DOOR will not work as it refers to the item, not the block (use WOOD**EN**_DOOR for this).
 
 In this method of saving, there is no further configuration available.
 
