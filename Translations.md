@@ -1,4 +1,4 @@
-Quests has which is located at /plugins/Quests/lang/en.yml by default. This YAML file can be edited at your discretion, whether it remain English-language or translated to something of your choice. However, it is recommended that you copy/paste a new file if you plan on editing the entire file. You can then rename the file (e.g. from "en.yml" to "fr.yml") and change the 'language' setting in config.yml to the name of your new language file.
+Quests has a language file which is located at /plugins/Quests/lang/en.yml by default. This YAML document can be edited at your discretion, whether it remain English-language or translated to something of your choice. However, it is recommended that you copy/paste a new file if you plan on editing the entire file. You can then rename the file (e.g. from "en.yml" to "fr.yml") and change the 'language' setting in config.yml to the name of your new language file.
 
 ### Updates
 
