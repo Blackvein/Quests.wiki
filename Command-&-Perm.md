@@ -1,4 +1,4 @@
-# Command/Perm
+# Command & Perm
 
 The 4 main commands are **/quests**, **/quest**, **/questadmin**, and **/events**.
 
