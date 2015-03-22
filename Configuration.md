@@ -1,6 +1,6 @@
 When Quests is first run, configuration files will be created in the /plugins/Quests directory. Each YAML configuration may vary depending on the version of Quests. However, examples of default configs and their values are provided below.
 
-### config.yml
+### [[config.yml]]
 
 ````
 language: en
