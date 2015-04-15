@@ -7,11 +7,11 @@ Note that _quests.admin.*_ and _quests.editor.*_ can be used to encompass all ad
 ````
 name: Quests
 main: me.blackvein.quests.Quests
-version: 2.3.4
+version: 2.4.0
 description: Player questing system
 website: http://dev.bukkit.org/server-mods/quests/
 dev-url: https://github.com/Blackvein/Quests/
-authors: [Blackvein]
+authors: [Blackvein, HappyPikachu]
 softdepend: [Citizens, PhatLoots, Vault]
 permissions:
     quests.quest:
@@ -47,6 +47,9 @@ permissions:
     quests.admin:
         description: Base Questsadmin command
         default: op
+    quests.admin.stats:
+        description: View Questing statistics of a player
+        default: op
     quests.admin.give:
         description: Force a player to take a Quest (Overrides requirements)
         default: op
@@ -70,6 +73,12 @@ permissions:
         default: op
     quests.admin.nextstage:
         description: Immediately force Stage completion for a player
+        default: op
+    quests.admin.purge:
+        description: Clear all Quests data of a player
+        default: op
+    quests.admin.remove:
+        description: Remove a completed Quest from a player
         default: op
     quests.admin.togglegui:
         description: Toggle GUI Quest Display on NPC's
@@ -118,7 +127,4 @@ commands:
     quest:
         description: Quest command
         permission: quests.quest
-    events:
-        description: Events
-        permission: quests.editor
 ````
