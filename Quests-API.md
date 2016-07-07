@@ -1,10 +1,14 @@
-Source - http://web.archive.org/web/20140908183254/http://blackvein.net/api.html
+**The API is currently untested as of 7/6/16. Proceed with caution!** Source - http://web.archive.org/web/20140908183254/http://blackvein.net/api.html
 
-The API for Quests is shrouded in mystery. Developed by Blackvein somewhere between dinosaur times and the Stone Age, there were originally several parts to it. Each part was a different jar library which could be used to create unique, custom modules. These modules would then be placed in the Quests/modules folder.
+The API for Quests is simple and lightweight. In order to use it, you must first choose one of the libraries specific to the custom module you wish to create. There are 3 libraries available for download:
 
-Those aforementioned libraries have been lost to the Interwebs. Ahead lies the documentation, preserved for posterity.
+Custom Requirements
+Custom Rewards
+Custom Objectives
 
-### Custom Requirements
+After following the directions for your selection, the module you create should then be placed in the Quests/modules folder.
+
+### Requirements API
 
 Building a Quest Requirement is very simple. To get started, create a Java class that extends the CustomRequirement class found in the Custom Requirement library. After that, check out this example of a Custom Requirement where the player must have a particular name in order to take the Quest:
 
@@ -53,7 +57,7 @@ The data Map contains the data that the person who created the Quest gave to it.
 
 Note: Although the data Map values are Objects, they are in effect Strings and cannot be cast to anything else. You must perform manual type-conversion if you want to obtain integers, booleans and whatnot.
 
-###Custom Rewards
+###Rewards API
 
 Building a Quest Reward is very simple. To get started, create a Java class that extends the CustomReward class found in the Custom Reward library. After that, check out this example of a Custom Reward where a player gets a GUI Inventory that pops up containing iron, gold and diamonds:
 
@@ -151,7 +155,7 @@ The data Map contains the data that the person who created the Quest gave to it.
 
 Note: Although the data Map values are Objects, they are in effect Strings and cannot be cast to anything else. You must perform manual type-conversion if you want to obtain integers, booleans and whatnot.
 
-###Custom Objectives
+###Objectives API
 
 Building a Quest Objective is a bit more complicated than Requirements/Rewards. To get started, create a Java class that extends the CustomObjective class found in the Custom Objective library. It must also implement the Bukkit Listener class. After that, check out this example of a Custom Objective where a player must gain a certain amount of experience to advance:
 
