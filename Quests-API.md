@@ -1,6 +1,6 @@
 **The API is currently untested as of 7/6/16. Proceed with caution!** Source - http://web.archive.org/web/20140908183254/http://blackvein.net/api.html
 
-The API for Quests is simple and lightweight. In order to use it, you must first choose one of the libraries specific to the custom module you wish to create. There are 3 libraries available for download:
+The API for Quests is simple and lightweight. In order to use it, you must first choose one of the libraries specific to the custom module you wish to create. There are 3 libraries available for **download**:
 
 * [Custom Requirements](https://dl.dropboxusercontent.com/u/72509980/CustomRequirement.jar)
 * [Custom Rewards](https://dl.dropboxusercontent.com/u/72509980/CustomReward.jar)
