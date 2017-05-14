@@ -79,7 +79,7 @@ events:
 quests:
   Miner:
     name: Stone Miner
-    ask-message: <yellow>Could you mine <purple>10<yellow> blocks of <purple>Stone<yellow>, and deliver the <purple>10<yellow> pieces <yellow>of <purple>Cobblestone<yellow> to me?
+    ask-message: <yellow>Mine <purple>10<yellow> blocks of <purple>Stone<yellow> and gather the <purple>10 pieces of <purple>Cobblestone<yellow>.
     finish-message: <yellow>Well done. Here is your reward.
     redo-delay: 1800
     requirements:
@@ -95,6 +95,8 @@ quests:
           - stone
           break-block-amounts:
           - 10
+          break-block-durability:
+          - 0
     rewards:
       money: 1000
       quest-points: 1
@@ -136,7 +138,7 @@ quests:
   CatchFish:
     name: Catch Fish
     ask-message: <yellow>Catch some fish!
-    finish-message: <yellow>Excellent. Here is some <green>experience<yellow>.
+    finish-message: <yellow>Good job. Here is some <green>experience<yellow>.
     requirements:
       quests:
       - Stone Miner
@@ -190,14 +192,19 @@ quests:
 |--------------|-------------|-------------|
 | break-block-names | list | Material names of blocks for the quester to break. |
 | break-block-amounts | list | Amounts of blocks that need to be broken. |
+| break-block-durability | list | Durability of blocks that need to be broken. |
 | damage-block-names | list | Material named of blocks for the quester to damage. |
 | damage-block-amounts | list | Amounts of blocks that need to be damaged. |
+| damage-block-durability | list | Durability of blocks that need to be damaged. |
 | place-block-names| list | Material names of blocks for the quester to place. |
 | place-block-amounts | list | Amounts of blocks that need to be placed. |
+| place-block-durability | list | Durability of blocks that need to be placed. |
 | use-block-names| list | Material names of blocks for the quester to use. For example, levers and doors. |
 | use-block-amounts | list | Amounts of blocks that need to be used. |
+| use-block-durability | list | Durability of blocks that need to be used. |
 | cut-block-names| list | Material names of blocks for the quester to cut by right-clicking with shears. |
 | cut-block-amounts | list | Amounts of blocks that need to be cut. |
+| cut-block-durability | list | Durability of blocks that need to be cut. |
 | fish-to-catch | number | Number of fish for the quester to catch via Fishing Rod. |
 | players-to-kill | number | Number of players that need to be killed. |
 | enchantments | string | Names of enchantments for the quester to enchant. |
