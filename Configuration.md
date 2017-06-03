@@ -251,7 +251,7 @@ quests:
 | money | number | Economy currency given as a reward to the player. |
 | exp | number | Experience given as a reward to the player. |
 | quest-points | number | Quest Points given as a reward to the player. |
-| commands | list | List of commands to be executed by the server (You may put "\<player\>" to refer to the player who completed the Quest. Leave slashes out.) |
+| commands | list | List of commands to be executed by the server (You may use "\<player\>" to refer to the player who completed the Quest; e.g. "money give <player> 20") |
 | permissions | list | List of permissions to be given to the player. The server must have a permissions plugin installed - SuperPerms will NOT work. |
 | rpg-item-ids | list | Requires [RPGItems](http://dev.bukkit.org/bukkit-plugins/rpg-items/). IDs of RPG Items that the quester will receive. |
 | rpg-item-amounts | list | Requires [RPGItems](http://dev.bukkit.org/bukkit-plugins/rpg-items/). Amount of each RPG Item to give to the player. |
