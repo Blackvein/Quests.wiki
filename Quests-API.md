@@ -57,7 +57,7 @@ The data Map contains the data that the person who created the Quest gave to it.
 
 Note: Although the data Map values are Objects, they are in effect Strings and cannot be cast to anything else. You must perform manual type-conversion if you want to obtain integers, booleans and whatnot.
 
-###Rewards API
+### Rewards API
 
 Building a Quest Reward is very simple. To get started, create a Java class that extends the CustomReward class found in the Custom Reward library. After that, check out this example of a Custom Reward where a player gets a GUI Inventory that pops up containing iron, gold and diamonds:
 
@@ -155,7 +155,7 @@ The data Map contains the data that the person who created the Quest gave to it.
 
 Note: Although the data Map values are Objects, they are in effect Strings and cannot be cast to anything else. You must perform manual type-conversion if you want to obtain integers, booleans and whatnot.
 
-###Objectives API
+### Objectives API
 
 Building a Quest Objective is a bit more complicated than Requirements/Rewards. To get started, create a Java class that extends the CustomObjective class found in the Custom Objective library. It must also implement the Bukkit Listener class. After that, check out this example of a Custom Objective where a player must gain a certain amount of experience to advance:
 
