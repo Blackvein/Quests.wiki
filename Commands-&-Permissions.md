@@ -1,4 +1,4 @@
-The 4 main commands are **/quests**, **/quest**, and **/questadmin**.
+The 3 main commands are **/quests**, **/quest**, and **/questadmin**.
 
 Rather than categorize all sub-commands, it is simpler to just [look at Quests's internal plugin.yml](https://github.com/Blackvein/Quests/blob/master/src/main/resources/plugin.yml). This  is a file containing all commands and permissions, along with their descriptions and default values.
 
