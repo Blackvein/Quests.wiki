@@ -1,0 +1,1 @@
+For latest wiki, visit https://github.com/FlyingPikachu/Quests
