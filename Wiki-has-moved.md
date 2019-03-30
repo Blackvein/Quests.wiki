@@ -1,1 +1,1 @@
-For latest wiki, visit https://github.com/FlyingPikachu/Quests
+For latest wiki, visit https://github.com/PikaMug/Quests
